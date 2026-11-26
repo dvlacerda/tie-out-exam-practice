@@ -1,7 +1,10 @@
 # Tie-Out: exam practice for Data Analytics in Accounting
 
-A static practice website for the SDU course *Data Analytics in Accounting*. It covers both parts of
-the oral exam:
+Assignment for **AI in Accounting and Business** (SDU Business School), Practice Website Case.
+Author: Diogo Lacerda.
+
+A static practice website for students taking the SDU course *Data Analytics in Accounting*. It covers
+both parts of the oral exam:
 
 - **Data manipulation:** 262 Excel and SQL questions built from the course cases (NYC film permits,
   ETL cases 3 and 4, IntegrateCo payroll, CS50 songs and movies, Chinook, OSU P-cards). They are
